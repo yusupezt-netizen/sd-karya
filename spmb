@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SD KARYA TOBOALI</title>
+
+<style>
+/* GENERAL */
+body{font-family:Arial, sans-serif;margin:0;background:#E8EBEA;line-height:1.6;}
+h2{color:#0046ff;margin-top:40px;}
+
+/* HEADER */
+header{
+    background:url('header.png') center/cover no-repeat;
+    height:350px;display:flex;flex-direction:column;
+    justify-content:center;align-items:center;
+    color:yellow;text-shadow:3px 3px 6px black;
+}
+header h1{
+    font-size:55px;
+    margin:0;
+    font-weight:900;
+    -webkit-text-stroke:2.2px white; /* Outline tipis */
+    color:#ffeb00; /* Warna teks */
+}
+header h3{font-size:24px;margin-top:8px;font-style:italic;}
+
+/* TEKS BERJALAN */
+.marquee{
+    background:#005eff;color:white;padding:10px;
+    font-size:20px;white-space:nowrap;overflow:hidden;
+}
+.marquee span{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{from{transform:translateX(100%);}to{transform:translateX(-100%);}}
+
+/* CONTAINER */
+.container{width:90%;margin:auto;padding:20px;}
+
+/* SLIDESHOW */
+.slideshow{width:100%;max-width:800px;display:none;margin:30px auto;border-radius:12px;}
+
+/* GALERI FOTO */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:12px;margin-top:30px;
+}
+.gallery img{
+    width:100%;height:170px;object-fit:cover;border-radius:10px;
+    transition:.3s;
+}
+.gallery img:hover{transform:scale(1.05);}
+
+/* PROFIL GURU */
+.guru-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;margin-top:30px;
+}
+.guru{
+    background:#f6f9ff;padding:15px;border-radius:12px;text-align:center;
+    border:2px solid #d5e4ff;transition:.3s;
+}
+.guru:hover{transform:scale(1.05);}
+.guru img{
+    width:100%;height:230px;object-fit:cover;border-radius:10px;margin-bottom:10px;
+}
+
+/* SPMB */
+.spmb-box{text-align:center;background:#f5faff;padding:25px;border-radius:15px;margin-top:40px;}
+.spmb-box img{width:350px;border-radius:10px;margin-bottom:10px;}
+.btn{
+    background:#0046ff;color:white;padding:12px 25px;border-radius:8px;
+    display:inline-block;text-decoration:none;font-size:18px;
+}
+.btn:hover{background:#002bb3;}
+
+/* FOOTER */
+footer{
+    background:#0028b8;color:white;margin-top:40px;padding:25px;text-align:center;
+}
+footer iframe{width:100%;height:250px;border-radius:10px;margin-top:10px;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>SD KARYA TOBOALI</h1>
+    <h3>"Mencerdaskan dengan Hati"</h3>
+</header>
+
+<div class="marquee"><span>📢 SPMB SD KARYA TOBOALI TELAH DIBUKA !!! — AYO DAFTAR SEKARANG JUGA !!! 📢</span></div>
+<div class="container">
+
+<!-- SEJARAH -->
+<h2>Sejarah Singkat</h2>
+<p>SD Karya berada di kecamatan Toboali, Kabupaten Bangka Selatan berdiri sejak tanggal 1 Januari 1968, 
+        merupakan salah satu Sekolah Dasar yang didirikan Yayasan Tunas Karya Pangkalpinang dibawah naungan 
+        Keuskupan Pangkalpinang. Pendidikan di SD Karya sejak berdiri menampilkan ciri khas Katolik sebagai 
+        landasan dasar pendidikan yang menjunjung tinggi nilai-nilai kebersamaan dan cinta kasih. <br><br>
+        Motivasi awal berdirinya SD Karya di Toboali, dikarenakan kebutuhan masyarakat sekitar yang merindukan 
+        adanya Sekolah Dasar di Kecamatan Toboali yang waktu itu masih sangat sedikit sekolah-sekolah yang ada. 
+        Atas inisiatif masyarakat khususnya umat Katolik yang begitu rindu akan pendidikan untuk putra-putri 
+        mereka agar mendapatkan pendidikan yang bermutu maka masyarakat mencoba mengajukan permohonan kepada 
+        Keuskupan Pangkalpinang untuk mendirikan Sekolah Dasar di Wilayah Toboali. <br><br>
+        Pada tahun 1967 bangunan SD Karya mulai dibangun dan diselesaikan. Tanggal 1 Januari 1968 dimulai pembukaan 
+        SD Katolik Karya Toboali dimulai dengan kelas 1 dan 2  yang diresmikan oleh Uskup Pangkalpinang Mgr. 
+        R.Reinchenbach SSCC.</p>
+
+<section id="visimisi">
+<h2>Visi & Misi Sekolah</h2>
+<p><b>VISI:</b> Menjadi sekolah unggul dalam prestasi, berkarakter, dan berwawasan global.</p>
+<br>
+<p><b>MISI:</b></p>
+<ul>
+<li>Membangun peserta didik beriman, beretika dan disiplin.</li>
+<li>Mengoptimalkan pembelajaran kreatif, aktif dan modern.</li>
+<li>Menyediakan fasilitas yang menunjang potensi siswa.</li>
+<li>Menghasilkan lulusan berprestasi dan berkarakter.</li>
+</ul>
+</section>
+
+
+<!-- SLIDESHOW -->
+<img src="img/foto1.png" class="slideshow">
+<img src="img/foto2.png" class="slideshow">
+<img src="img/foto3.png" class="slideshow">
+<img src="img/foto4.png" class="slideshow">
+
+<!-- GALERI ESKUL -->
+<h2>Galeri Ekstrakurikuler</h2>
+    <div class="gallery">
+        <img src="foto-eskul/eskul1.PNG" alt="Eskul Karate">
+        <div class="eskul-name">Karate</div>
+        <img src="foto-eskul/eskul2.JPEG" alt="Eskul Gamcer">
+        <div class="eskul-name">Lukis</div>
+        <img src="foto-eskul/eskul3.JPEG" alt="Eskul Tari">
+        <div class="eskul-name">Tari</div>
+        <img src="foto-eskul/eskul4.JPEG" alt="Eskul Musik">
+        <div class="eskul-name">Musik</div>
+        <img src="foto-eskul/eskul5.JPEG" alt="Eskul Padus">
+        <div class="eskul-name">Padus</div>
+        <img src="foto-eskul/eskul6.PNG" alt="Eskul Vokal">
+        <div class="eskul-name">Vokal</div>
+        <img src="foto-eskul/eskul7.JPEG" alt="Eskul Pramuka">
+        <div class="eskul-name">Pramuka</div>
+        <img src="foto-eskul/eskul8.JPEG" alt="Eskul MIPA">
+        <div class="eskul-name">MIPA</div>
+
+</div>
+
+<!-- PROFIL GURU -->
+<h2>Profil Guru & Tenaga Didik</h2>
+<div class="guru-box">
+    <div class="guru"><img src="logo.png"><b>SD ARYA</b><br>SQUAD</div>
+    <div class="guru"><img src="kepsek.png"><b>Agnes Anjelia, S.Pd</b><br>Kepala Sekolah</div>
+    <div class="guru"><img src="tu.png"><b>Febriani Putri Riko</b><br>Tata Usaha</div>
+    <div class="guru"><img src="pustakawan.png"><b>Yusup Ngatiman</b><br>Pustakawan</div>
+    <div class="guru"><img src="satpam.png"><b>Maurus Ovardus Sareng</b><br>Satpam</div>
+    <div class="guru"><img src="pramusaji.png"><b>Joseph Fremenli Karontus</b><br>Satpam</div>
+    <div class="guru"><img src="guru7.png"><b>Suster Grace,PRR</b><br>Guru Agama Katolik</div>
+    <div class="guru"><img src="guru8.png"><b>Liawaty, S.Si</b><br>Guru Mandarin</div>
+    <div class="guru"><img src="guru1.png"><b>Vinsensia, S.Pd</b><br>Guru Kelas 1</div>
+    <div class="guru"><img src="guru2.png"><b>Yasmine Sri Yanti, S.Pd</b><br>Guru Kelas 2</div>
+    <div class="guru"><img src="guru3.png"><b>Tobias Pa, S.Pd</b><br>Guru Kelas 3</div>
+    <div class="guru"><img src="guru4.png"><b>Trifosa Fonny, S.Pd</b><br>Guru Kelas 4</div>
+    <div class="guru"><img src="guru5.png"><b>Suprih Adi, S.Pd</b><br>Guru Kelas 5</div>
+    <div class="guru"><img src="guru6.png"><b>Anggiat Dame Siahaan, S.Pd</b><br>Guru Kelas 6</div>   
+</div>
+
+<!-- PROMOSI SPMB -->
+<div class="spmb-box">
+    <section id="spmb" style="background:#ffd400;padding:30px;text-align:center;border-radius:8px;margin:40px 0;">
+    <h2>Sistem Penerimaan Murid Baru (SPMB)</h2>
+        <p>Telah dibuka pendaftaran peserta didik baru tahun ajaran 2026-2027.</p>
+        <img src="spmb.png" class="foto-spmb" alt="Poster SPMB">
+
+    <p style="font-size:18px;color:#000;margin:20px auto;max-width:850px;line-height:1.6;">
+    Ayo bergabung bersama kami! SD Karya Toboali membuka pendaftaran siswa baru untuk Tahun Ajaran terbaru.
+    Kami siap mendampingi putra-putri Anda bertumbuh menjadi pribadi yang berprestasi, terampil, dan berkarakter.
+    Dengan lingkungan belajar yang nyaman dan berlandaskan nilai-nilai Katolik, siswa dibimbing untuk meraih
+    masa depan yang lebih baik. <br>
+    <b>"PEMBELAJARAN MENARIK DAN INTERAKTIF"</b>
+    </p>
+
+    <div style="margin-top:25px;">
+        <a href="#" style="
+            background:#0034a8;color:white;padding:14px 26px;
+            font-size:18px;text-decoration:none;border-radius:6px;
+            font-weight:bold;box-shadow:0 3px 6px rgba(0,0,0,0.3);
+        ">DAFTAR SEKARANG</a>
+    </div>
+
+    <p style="margin-top:20px;font-size:16px;color:#0034a8;font-weight:bold;">
+    📞 Info PPDB: 085772112838 (WhatsApp: Agnes Anjelia)<br>
+    📍 Alamat: Jalan Jendral Sudirman No 24, RT 02 RW 05 Kelurahan Toboali, Kecamatan Toboali, 
+Kabupaten Bangka Selatan, Provinsi Kepulauan Bangka Belitung
+    </p>
+</div>
+
+<footer id="kontak">
+    <h3>SD KARYA TOBOALI</h3>
+    <p>BUKA PIKIRAN, SENTUH HATI, BENTUK MASA DEPAN</p>
+    
+    <br>
+    <p>© 2025 - SD Karya Toboali | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
